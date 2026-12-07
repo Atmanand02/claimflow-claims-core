@@ -1,0 +1,48 @@
+
+# ==============================
+# Environment Variables & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# IntelliJ IDEA
+# ==============================
+.idea/
+*.iml
+out/
+
+# ==============================
+# Java & Maven
+# ==============================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+
+# ==============================
+# Node.js & React
+# ==============================
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# ==============================
+# Build & Test
+# ==============================
+build/
+coverage/
+.test-results/
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
