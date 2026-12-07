@@ -1,0 +1,1 @@
+-- Initial schema migration. Add domain tables here as the claims model is designed.
