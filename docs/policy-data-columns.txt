@@ -1,0 +1,32 @@
+Original CSV Filename: SGI_MOTOR_POLICIES_18NOV.csv
+Actual Data Rows (excluding header): 22132
+
+Columns (in original order):
+1. POL_NO
+2. INSURED
+3. MOBILE
+4. REG_NO
+5. MAKE_MODEL
+6. MFG_YR
+7. IDV
+8. COVER
+9. START_DT
+10. END_DT
+11. BRANCH
+12. NCB
+13. ADDON
+
+Observations (Missing / Unusual Values):
+- POL_NO: 0 blank values.
+- INSURED: 0 blank values.
+- MOBILE: 680 blank values.
+- REG_NO: 0 blank values.
+- MAKE_MODEL: 0 blank values.
+- MFG_YR: 0 blank values.
+- IDV: 3562 blank values.
+- COVER: 0 blank values.
+- START_DT: 0 blank values.
+- END_DT: 0 blank values.
+- BRANCH: 0 blank values.
+- NCB: 0 blank values.
+- ADDON: 9853 blank values.
