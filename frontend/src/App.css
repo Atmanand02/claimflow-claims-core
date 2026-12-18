@@ -1,0 +1,864 @@
+#root {
+  min-height: 100vh;
+}
+
+.login-layout {
+  display: grid;
+  grid-template-columns: minmax(390px, 0.92fr) minmax(520px, 1.08fr);
+  min-height: 100vh;
+  background: #f7f9fa;
+}
+
+.welcome-panel {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 42px clamp(34px, 5.5vw, 84px) 38px;
+  color: #fff;
+  background: linear-gradient(145deg, #102a40 0%, #15394f 62%, #1a4e5c 100%);
+}
+
+.welcome-panel::before,
+.welcome-panel::after {
+  position: absolute;
+  right: -180px;
+  bottom: -210px;
+  width: 620px;
+  height: 620px;
+  border: 1px solid rgb(255 255 255 / 9%);
+  border-radius: 50%;
+  content: '';
+}
+
+.welcome-panel::after {
+  right: -110px;
+  bottom: -145px;
+  width: 480px;
+  height: 480px;
+  border-color: rgb(255 255 255 / 7%);
+}
+
+.brand-lockup {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+
+.brand-mark {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 11px;
+  color: #fff;
+  background: linear-gradient(145deg, #52a699, #28796f);
+  box-shadow: 0 5px 16px rgb(10 26 42 / 18%);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: -0.07em;
+}
+
+.welcome-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 490px;
+  margin-top: -30px;
+}
+
+.eyebrow {
+  margin: 0 0 13px;
+  color: #70828f;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.15em;
+}
+
+.eyebrow-light {
+  color: #9acdc4;
+}
+
+.welcome-copy h1 {
+  max-width: 470px;
+  margin: 0;
+  font-size: clamp(42px, 5.2vw, 68px);
+  font-weight: 560;
+  letter-spacing: -0.065em;
+  line-height: 1.03;
+}
+
+.welcome-description {
+  max-width: 375px;
+  margin: 22px 0 0;
+  color: #b4c6cf;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.welcome-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a7bac4;
+  font-size: 11px;
+}
+
+.status-dot,
+.total-dot,
+.scope-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #61baa8;
+}
+
+.footer-divider {
+  margin: 0 2px;
+  color: #5e7a89;
+}
+
+.welcome-orbit {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.orbit-one {
+  right: 4%;
+  bottom: 22%;
+  width: 12px;
+  height: 12px;
+  background: #5cb5a4;
+  box-shadow: 0 0 0 11px rgb(92 181 164 / 9%), 0 0 0 26px rgb(92 181 164 / 5%);
+}
+
+.orbit-two {
+  top: 27%;
+  right: 15%;
+  width: 5px;
+  height: 5px;
+  background: rgb(255 255 255 / 70%);
+}
+
+.login-panel {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 32px 24px;
+}
+
+.login-card {
+  width: min(100%, 410px);
+  padding: 12px 0;
+}
+
+.mobile-brand-lockup {
+  display: none;
+}
+
+.login-heading {
+  margin-bottom: 31px;
+}
+
+.login-icon-wrap {
+  display: grid;
+  width: 45px;
+  height: 45px;
+  margin-bottom: 27px;
+  place-items: center;
+  border: 1px solid #deebe8;
+  border-radius: 14px;
+  background: #edf6f3;
+}
+
+.lock-icon {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.login-icon-wrap .lock-icon {
+  color: #317f75;
+}
+
+.login-heading .eyebrow {
+  margin-bottom: 9px;
+  color: #378279;
+}
+
+.login-heading h2 {
+  margin: 0;
+  color: #192e3d;
+  font-size: 27px;
+  font-weight: 650;
+  letter-spacing: -0.045em;
+}
+
+.login-subtitle {
+  margin: 9px 0 0;
+  color: #788790;
+  font-size: 13px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  margin-bottom: 8px;
+  color: #344956;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.login-form input {
+  width: 100%;
+  height: 46px;
+  margin-bottom: 20px;
+  padding: 0 13px;
+  border: 1px solid #dce4e7;
+  border-radius: 8px;
+  outline: none;
+  color: #1b303e;
+  background: #fff;
+  font: inherit;
+  font-size: 13px;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.login-form input::placeholder {
+  color: #9aa6ac;
+}
+
+.login-form input:focus {
+  border-color: #378279;
+  box-shadow: 0 0 0 3px rgb(55 130 121 / 13%);
+}
+
+.password-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.password-label-row label {
+  margin-bottom: 8px;
+}
+
+.primary-button {
+  display: flex;
+  min-height: 47px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  background: #236f68;
+  box-shadow: 0 5px 12px rgb(35 111 104 / 15%);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  transition: background 150ms ease, transform 150ms ease;
+}
+
+.primary-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #1b5e58;
+}
+
+.primary-button:focus-visible,
+.text-button:focus-visible {
+  outline: 3px solid rgb(55 130 121 / 28%);
+  outline-offset: 3px;
+}
+
+.primary-button:disabled {
+  cursor: progress;
+  opacity: 0.72;
+}
+
+.arrow-icon {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.form-error {
+  margin: -5px 0 15px;
+  color: #a93636;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.login-security-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+  color: #829098;
+  font-size: 11px;
+}
+
+.login-security-note .lock-icon {
+  width: 14px;
+  height: 14px;
+  color: #69958e;
+}
+
+.login-panel-footer {
+  margin-top: 48px;
+  color: #96a2a8;
+  font-size: 10px;
+}
+
+.workspace-shell {
+  display: flex;
+  min-height: 100vh;
+  color: #203643;
+  background: #f6f8f9;
+}
+
+.sidebar {
+  position: fixed;
+  z-index: 2;
+  display: flex;
+  width: 242px;
+  height: 100vh;
+  flex-direction: column;
+  padding: 24px 17px 18px;
+  border-right: 1px solid #e7ecee;
+  background: #fff;
+}
+
+.sidebar-brand {
+  padding: 0 7px;
+  color: #1b3443;
+}
+
+.sidebar-brand .brand-mark {
+  width: 33px;
+  height: 33px;
+  border: 0;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.sidebar-section-label {
+  margin: 45px 9px 11px;
+  color: #9aa6ab;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.13em;
+}
+
+.sidebar-nav-item {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 11px;
+  padding: 0 10px;
+  border-radius: 7px;
+  color: #62737d;
+  font-size: 12px;
+  font-weight: 560;
+}
+
+.sidebar-nav-item.active {
+  color: #236f68;
+  background: #edf6f3;
+}
+
+.sidebar-nav-item svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.nav-count {
+  margin-left: auto;
+  color: #75908a;
+  font-size: 10px;
+}
+
+.sidebar-bottom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding: 13px 5px 2px;
+  border-top: 1px solid #edf0f1;
+}
+
+.sidebar-tenant-badge {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 9px;
+  color: #246e67;
+  background: #e7f2ee;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.sidebar-tenant-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sidebar-tenant-copy strong {
+  overflow: hidden;
+  color: #354a56;
+  font-size: 10px;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sidebar-tenant-copy span {
+  color: #929fa5;
+  font-size: 9px;
+}
+
+.workspace-main {
+  width: calc(100% - 242px);
+  min-height: 100vh;
+  margin-left: 242px;
+}
+
+.topbar {
+  display: flex;
+  height: 69px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 42px;
+  border-bottom: 1px solid #e8edef;
+  background: #fff;
+}
+
+.breadcrumb,
+.account-menu {
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumb {
+  gap: 10px;
+  color: #96a1a6;
+  font-size: 11px;
+}
+
+.breadcrumb strong {
+  color: #3f535e;
+  font-weight: 650;
+}
+
+.account-menu {
+  gap: 10px;
+  color: #64747c;
+  font-size: 11px;
+}
+
+.avatar {
+  display: grid;
+  width: 29px;
+  height: 29px;
+  place-items: center;
+  border: 1px solid #dbe8e4;
+  border-radius: 50%;
+  color: #34796f;
+  background: #edf6f3;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.account-name {
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-button {
+  margin-left: 8px;
+  padding: 7px 0 7px 8px;
+  border: 0;
+  color: #477c75;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.page-content {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+  padding: 43px 42px 32px;
+}
+
+.page-heading-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.page-heading-row .eyebrow {
+  margin-bottom: 8px;
+  color: #46877e;
+  font-size: 9px;
+}
+
+.page-heading-row h1 {
+  margin: 0;
+  color: #1c3443;
+  font-size: 31px;
+  font-weight: 630;
+  letter-spacing: -0.055em;
+}
+
+.page-subtitle {
+  margin: 8px 0 0;
+  color: #7d8a91;
+  font-size: 12px;
+}
+
+.claims-total {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  border: 1px solid #e4ebec;
+  border-radius: 7px;
+  color: #62747a;
+  background: #fff;
+  font-size: 10px;
+}
+
+.total-dot {
+  width: 6px;
+  height: 6px;
+}
+
+.claims-card {
+  overflow: hidden;
+  border: 1px solid #e4eaec;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgb(27 52 67 / 3%);
+}
+
+.claims-card-heading {
+  display: flex;
+  min-height: 78px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 17px 21px;
+  border-bottom: 1px solid #edf0f1;
+}
+
+.claims-card-heading h2 {
+  margin: 0;
+  color: #2c414d;
+  font-size: 13px;
+  font-weight: 680;
+}
+
+.claims-card-heading p {
+  margin: 5px 0 0;
+  color: #8b989e;
+  font-size: 10px;
+}
+
+.list-filter-label {
+  padding: 7px 9px;
+  border: 1px solid #e8edef;
+  border-radius: 5px;
+  color: #708087;
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 0.07em;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.claims-card table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.claims-card th {
+  height: 41px;
+  padding: 0 20px;
+  color: #89969c;
+  background: #fbfcfc;
+  font-size: 9px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.claims-card td {
+  height: 54px;
+  padding: 0 20px;
+  border-top: 1px solid #f0f2f3;
+  color: #63737b;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.claim-number {
+  color: #397a72 !important;
+  font-weight: 650;
+}
+
+.stage-pill {
+  padding: 5px 8px;
+  border-radius: 20px;
+  color: #71847f;
+  background: #f1f5f3;
+  font-size: 9px;
+}
+
+.empty-state {
+  display: flex;
+  min-height: 260px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 22px 34px;
+  text-align: center;
+}
+
+.empty-illustration {
+  width: 90px;
+  height: 78px;
+  margin-bottom: 12px;
+}
+
+.empty-state h3 {
+  margin: 0;
+  color: #304753;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.empty-state p {
+  max-width: 300px;
+  margin: 8px 0 0;
+  color: #8a979d;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.claims-card-footer {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-top: 1px solid #edf0f1;
+  color: #94a0a5;
+  font-size: 9px;
+}
+
+.company-scope {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #71867f;
+}
+
+.scope-dot {
+  width: 5px;
+  height: 5px;
+}
+
+.workspace-footnote {
+  margin: 14px 2px 0;
+  color: #9aa5a9;
+  font-size: 9px;
+}
+
+@media (max-width: 900px) {
+  .login-layout {
+    grid-template-columns: minmax(290px, 0.8fr) minmax(390px, 1.2fr);
+  }
+
+  .welcome-panel {
+    padding-right: 34px;
+    padding-left: 34px;
+  }
+
+  .welcome-copy h1 {
+    font-size: 48px;
+  }
+
+  .sidebar {
+    width: 205px;
+  }
+
+  .workspace-main {
+    width: calc(100% - 205px);
+    margin-left: 205px;
+  }
+
+  .topbar {
+    padding: 0 25px;
+  }
+
+  .page-content {
+    padding-right: 25px;
+    padding-left: 25px;
+  }
+}
+
+@media (max-width: 680px) {
+  .login-layout {
+    display: block;
+    min-height: 100vh;
+  }
+
+  .welcome-panel {
+    display: none;
+  }
+
+  .login-panel {
+    min-height: 100vh;
+    padding: 28px 24px 22px;
+  }
+
+  .login-card {
+    width: min(100%, 410px);
+  }
+
+  .mobile-brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 52px;
+    color: #1b3443;
+    font-size: 17px;
+    font-weight: 680;
+    letter-spacing: -0.04em;
+  }
+
+  .mobile-brand-lockup .brand-mark {
+    width: 33px;
+    height: 33px;
+  }
+
+  .login-panel-footer {
+    margin-top: 40px;
+  }
+
+  .sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 17px;
+    border-right: 0;
+    border-bottom: 1px solid #e7ecee;
+  }
+
+  .sidebar-section-label,
+  .sidebar-nav-item,
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .workspace-shell {
+    display: block;
+  }
+
+  .workspace-main {
+    width: 100%;
+    min-height: calc(100vh - 58px);
+    margin-left: 0;
+  }
+
+  .topbar {
+    height: 58px;
+    padding: 0 17px;
+  }
+
+  .account-name {
+    max-width: 90px;
+  }
+
+  .page-content {
+    padding: 30px 16px 24px;
+  }
+
+  .page-heading-row {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .page-heading-row h1 {
+    font-size: 27px;
+  }
+
+  .page-subtitle {
+    max-width: 240px;
+    line-height: 1.5;
+  }
+
+  .claims-total {
+    flex: 0 0 auto;
+  }
+
+  .claims-card-heading {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .claims-card th,
+  .claims-card td {
+    padding-right: 13px;
+    padding-left: 13px;
+  }
+
+  .claims-card-footer {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+}
